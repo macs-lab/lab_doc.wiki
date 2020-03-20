@@ -8,6 +8,7 @@ Please feel free to add useful information/knowledge here at an appropriate page
 
 * Tutorials relate to a specific topic
 * Instructions of how to operate lab facilities
+* Lab onboarding materials
 * (list to be extended)
 
 The information related to a specific repository should be in the README of that repository. If you find inaccurate information and want to discuss, open an issue on this repository. Otherwise, go ahead to update the page.
