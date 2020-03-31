@@ -53,6 +53,8 @@ Many ROS drivers of a real robot (e.g., [Universal_Robots_ROS_Driver](https://gi
 * Create a .yaml config file to define your controller (see [here] for some commonly used controllers)
 * In the launch file, use [controller_manager](http://wiki.ros.org/controller_manager) package to spawn or load the controllers.
 
+After this tutorial, you should be able to control the motion of the simulated robot using ROS messages or action services.
+
 ## DEBUG
 Here I listed some problems that I have encountered and finally figured out the cause. Please feel free to contribute to the list.
 * When using roslaunch, Gazebo sometimes can't boot properly.
