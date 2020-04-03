@@ -65,3 +65,6 @@ Here I listed some problems that I have encountered and finally figured out the 
 
 * Newly created simple Xacro-based robot didn’t show up in Gazebo.
     * The ``<initial>`` tag of my link is not specified, which is however required in Gazebo.
+
+## Training video
+Hui showed a step-by-step demo on building a simple robot in Gazebo using URDF and connected with ros_control. The recorded video is uploaded to our [google drive](https://drive.google.com/a/uw.edu/file/d/1yzZaFS3hL4beCkSSzn66IyuupfwVBy_V/view?usp=sharing) (ask permissions if you don't have access)
