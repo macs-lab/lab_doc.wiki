@@ -7,3 +7,4 @@
     * UR robot onboarding
     * MIR robot onboarding
     * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
+    * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
