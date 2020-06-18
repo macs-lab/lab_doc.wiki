@@ -43,3 +43,6 @@ If you can successfully code the above practice task (either using C++ or Python
 # 5. Advanced Topics
 - The actionlib is used quite often in [ROS_Control](http://wiki.ros.org/ros_control), [MoveIt!](https://moveit.ros.org/) and 
  [ROS_Navigation](http://wiki.ros.org/navigation). It's good to know what is called an action. http://wiki.ros.org/actionlib. 
+- Gazebo Simulation. See https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding
+- [ROS_control](http://wiki.ros.org/ros_control). Our manipulators use the [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
+- [MoveIt](https://moveit.ros.org/).
