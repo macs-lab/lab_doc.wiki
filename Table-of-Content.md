@@ -6,12 +6,12 @@
   * LaTeX and LyX
 * Software tools 
     * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
-    * UR robot onboarding
-    * MIR robot onboarding
+    * UR robot onboarding <!-- Hui -->
+    * MIR robot onboarding <!-- Dan -->
     * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
     * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
 * Hardware tools
-  * General hardware: [Thorlabs](www.thorlabs.com)
+  * General hardware: [Thorlabs](www.thorlabs.com), [McMaster-Carr](https://www.mcmaster.com/)
   * General optics
   * Machining
   * Laser optics
