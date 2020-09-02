@@ -3,7 +3,7 @@
 * [How to contribute the Wiki](https://github.com/macs-lab/lab_doc/wiki/How-to-contribute-the-wiki)
 * Lab general onboarding
   * Hardware tools
-    * General hardware: [Thorlabs](www.thorlabs.com)
+    * General hardware: [Thorlabs](www.thorlabs.com), [McMaster-Carr](https://www.mcmaster.com/)
     * General optics
     * Machining
     * Laser optics
@@ -11,8 +11,8 @@
   * LaTeX and LyX
 * Robotics onboaring
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
-  * UR robot onboarding
-  * MIR robot onboarding
+  * UR robot onboarding <!-- Hui -->
+  * MIR robot onboarding <!-- Dan -->
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
   * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
 * Design onboarding
@@ -26,14 +26,3 @@
   * Motor control onboarding
   * Cameras and sensing onboarding
 * 3D printing onboarding
-* Software tools 
-    * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
-    * UR robot onboarding <!-- Hui -->
-    * MIR robot onboarding <!-- Dan -->
-    * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
-    * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
-* Hardware tools
-  * General hardware: [Thorlabs](www.thorlabs.com), [McMaster-Carr](https://www.mcmaster.com/)
-  * General optics
-  * Machining
-  * Laser optics
