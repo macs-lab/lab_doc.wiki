@@ -9,20 +9,21 @@
     * Laser optics
 * Writing and publishing
   * LaTeX and LyX
-* Robotics onboaring
+* Robotics
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
   * UR robot onboarding <!-- Hui -->
   * MIR robot onboarding <!-- Dan -->
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
   * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
-* Design onboarding
+* Design
   * Design principles
   * Standards
   * Solidworks
   * Build and fabrication
-* Mechatronics onboarding
+* Mechatronics
   * Electronics
   * PID
   * Motor control onboarding
   * Cameras and sensing onboarding
 * 3D printing onboarding
+* Controls
