@@ -9,6 +9,9 @@
     * Laser optics
 * Writing and publishing
   * LaTeX and LyX
+  * Python
+      * Introduction: [A whirlwind tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
+      * Linear algebra, data analysis, visualization, and more: [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 * Robotics
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
   * UR robot onboarding <!-- Hui -->
