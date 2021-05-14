@@ -18,6 +18,8 @@
   * MIR robot onboarding <!-- Dan -->
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
   * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
+  * [Running UR driver in separate machine](https://github.com/macs-lab/lab_doc/wiki/Running-Universal_Robots_ROS_Driver-in-a-separate-machine)
+
 * Design
   * Design principles
   * Standards
