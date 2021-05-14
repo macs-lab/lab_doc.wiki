@@ -29,3 +29,8 @@ The UR ROS driver should be started and running on the mini PC now. Run the 'ext
 $ export ROS_MASTER_URI=http://macs:11311/
 ```
 You can run rqt_joint_trajectory_controller in the main PC to send commands to the ROS driver in the mini PC now.
+
+# Reference
+* How to setup SSH: https://phoenixnap.com/kb/ssh-to-connect-to-remote-server-linux-or-windows
+* Debug network: https://wiki.ros.org/ROS/NetworkSetup
+* ROS doc: http://wiki.ros.org/ROS/Tutorials/MultipleMachines
