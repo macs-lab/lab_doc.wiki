@@ -21,7 +21,7 @@ $ roscore
 4. in mini PC's terminal, run:
 ```
 $ export ROS_MASTER_URI=http://macs:11311/
-$ roslaunch macs_dual_arm righ_arm_bringup.launch
+$ roslaunch macs_dual_arm right_arm_bringup.launch
 ```
 The UR ROS driver should be started and running on the mini PC now. Run the 'external_control.urp' program, then the driver is ready to receive control commands.
 5. in main PC's terminal, run:
