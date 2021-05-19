@@ -12,7 +12,7 @@ To run the ROS driver for the right UR arm, follow the steps:
 ```
 $ ssh macs@ur-controller-pc
 ```
-Then type in the passcode: qwertyuiop[] Now you have logged into the mini PC's terminal.
+Then type in the passcode: `qwertyuiop[]` Now you have logged into the mini PC's terminal.
 
 3. Start roscore in the main PC:
 ```
