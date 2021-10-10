@@ -14,6 +14,7 @@
       * Linear algebra, data analysis, visualization, and more: [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 * Robotics
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
+  * Theory: [Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
   * UR robot onboarding <!-- Hui -->
   * MIR robot onboarding <!-- Dan -->
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
