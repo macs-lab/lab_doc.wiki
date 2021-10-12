@@ -41,6 +41,7 @@ If you can successfully code the above practice task (either using C++ or Python
 * Tmux: enhance your terminal experience! I found these two tutorials helpful: [introduction](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/), [customize key bindings](https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/)
 
 # 5. Advanced Topics
+- ROS, Python2, and Python3: [Working With Python 3 In ROS Kinetic Or Melodic](https://dhanoopbhaskar.com/blog/2020-05-07-working-with-python-3-in-ros-kinetic-or-melodic/)
 - The actionlib is used quite often in [ROS_Control](http://wiki.ros.org/ros_control), [MoveIt!](https://moveit.ros.org/) and 
  [ROS_Navigation](http://wiki.ros.org/navigation). It's good to know what is called an action. http://wiki.ros.org/actionlib. 
 - Gazebo Simulation. See https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding
