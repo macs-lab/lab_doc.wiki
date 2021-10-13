@@ -5,7 +5,7 @@ This is the easiest way and it will not destroy your current system in any way. 
 
 There are many detailed tutorials on this topic, for example, https://itsfoss.com/install-linux-in-virtualbox/
 
-We are using **ROS Melodic** so please install Ubuntu **18.04 LTS** version.
+We are using **ROS Melodic** so please install Ubuntu **18.04 LTS** version. Research into upgrading to the more recent long-term support **[ROS Noetic Ninjemys](http://wiki.ros.org/noetic/Installation)** and **ROS 2** is underway 2021-2022.
 
 ### 1.2 Dual boot Linux
 If you have enough disk space, you can install a Ubuntu system alongside your Win system (I haven't tested with Mac OS). When you boot your computer, you can choose which OS to go into. This is the current setting on my personal computer.
@@ -17,9 +17,9 @@ Just follow the Dual boot Linux process, you will have an option to choose wheth
 
 
 # 2. Install ROS
-Easy. See http://wiki.ros.org/melodic/Installation/Ubuntu
+This is easy. See http://wiki.ros.org/ROS/Installation
 
-At the time of writing, our lab is using the **melodic** version of ROS.
+At the time of writing, our lab is using the **[melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)** version of ROS.
 
 # 3. Follow the ROS Tutorials
 
@@ -28,7 +28,7 @@ Going over all basic beginner-level tutorials is highly recommended. See http://
 If your time is very limited, skip the tutorials 10, 14, 15, 16.
 
 # 4. Test your skills
-In tutorial "[Understanding ROS Topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics)", you have see the turtlesim node displaying a turtle on your screen. This node is a subscriber that subscribed to the "/turtle1/command_velocity" topic.
+In the tutorial "[Understanding ROS Topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics)", you have seen the turtlesim node displaying a turtle on your screen. This node is a subscriber that subscribed to the "/turtle1/command_velocity" topic.
 
 Now please try to code your own keyboard teleoperation program to control the motion of the turtle (i.e., control the turtle using your keyboard). We already had a keyboard receiver available to use (source:  https://github.com/xiaohuits/keyboard_receiver).
 
@@ -44,6 +44,6 @@ If you can successfully code the above practice task (either using C++ or Python
 - ROS, Python2, and Python3: [Working With Python 3 In ROS Kinetic Or Melodic](https://dhanoopbhaskar.com/blog/2020-05-07-working-with-python-3-in-ros-kinetic-or-melodic/)
 - The actionlib is used quite often in [ROS_Control](http://wiki.ros.org/ros_control), [MoveIt!](https://moveit.ros.org/) and 
  [ROS_Navigation](http://wiki.ros.org/navigation). It's good to know what is called an action. http://wiki.ros.org/actionlib. 
-- Gazebo Simulation. See https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding
+- Gazebo Simulation: See https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding
 - [ROS_control](http://wiki.ros.org/ros_control). Our manipulators use the [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
 - [MoveIt](https://moveit.ros.org/).
