@@ -8,7 +8,7 @@
     * Machining
     * Laser optics
 * Writing and publishing
-  * LaTeX and [LyX](https://www.lyx.org)
+  * [LaTeX](https://www.overleaf.com/learn) and [LyX](https://www.lyx.org)
 * Robotics
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
