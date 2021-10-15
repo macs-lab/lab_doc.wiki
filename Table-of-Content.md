@@ -13,6 +13,7 @@
       * Introduction: [A whirlwind tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
       * Linear algebra, data analysis, visualization, and more: [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 * Robotics
+  * [Linux command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
   * Theory: [Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
   * UR robot onboarding <!-- Hui -->
