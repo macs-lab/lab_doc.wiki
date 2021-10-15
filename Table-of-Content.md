@@ -25,6 +25,7 @@
   * Python
       * Introduction: [A whirlwind tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
       * Linear algebra, data analysis, visualization, and more: [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+  * Machine learning on [PyTorch](https://pytorch.org) 
 
 * Design
   * Design principles
