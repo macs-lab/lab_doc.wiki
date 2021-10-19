@@ -1,7 +1,28 @@
+## What is Gazebo?
+"Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments. While similar to game engines, Gazebo offers physics simulation at a much higher degree of fidelity, a suite of sensors, and interfaces for both users and programs." -- Gazebo official guide
+
+Typical uses of Gazebo include:
+
+testing robotics algorithms,
+
+designing robots,
+
+performing regression testing with realistic scenarios
+
+A few key features of Gazebo include:
+
+multiple physics engines,
+
+a rich library of robot models and environments,
+
+a wide variety of sensors,
+
+convenient programmatic and graphical interfaces
+
 
 ## 1. Building a Robot using SDF model
 
-This part corresponds to the Official Gazebo Tutorials: [Build a Robot](http://gazebosim.org/tutorials?cat=build_robot). Read through this tutorial. After this tutorial, you should be able to spawn an SDF-defined robot in Gazebo. The following are some notes I found useful.
+Read through the Official Gazebo Tutorials: [Build a Robot](http://gazebosim.org/tutorials?cat=build_robot). After this tutorial, you should be able to spawn an SDF-defined robot in Gazebo. The following are some useful notes:
 
 * To make your SDF model visible to Gazebo you must 1)have your model follow the formatting rules for the Gazebo [Model Database directory structure](http://gazebosim.org/tutorials?tut=model_structure&cat=build_robot). 2)put your model inside the Gazebo model search path. Here is an example to create a ``My Robot`` model defined by ``model.sdf`` file inside the default search path (``~/.gazebo/models``)
 
