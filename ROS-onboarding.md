@@ -37,13 +37,13 @@ Hint: here you need to code a node that subscribes to the keyboard_receiver  to 
 If you can successfully code the above practice task (either using C++ or Python), then we believe that you have learned the basics and are ready to play with the real robot. 
 
 # Tools
-* [VSCode](https://code.visualstudio.com/): My prefered IDE. Install the [ROS extension](https://marketplace.visualstudio.com/items?itemName=ms-iot.vscode-ros) and it's all set! If you are a Vim guy, try the Vim extension. Debug ROS node is also possible (see [here](https://github.com/ms-iot/vscode-ros/blob/master/doc/debug-support.md#attach))!
-* Tmux: enhance your terminal experience! I found these two tutorials helpful: [introduction](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/), [customize key bindings](https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/)
+* [VSCode](https://code.visualstudio.com/): This is our preferred IDE for coding. Install the [ROS extension](https://marketplace.visualstudio.com/items?itemName=ms-iot.vscode-ros) and it's all set! If you are a Vim or Emacs person, multiple extensions exist to set up a flexible IDE. Debug ROS node is also possible (see [here](https://github.com/ms-iot/vscode-ros/blob/master/doc/debug-support.md#attach))!
+* Tmux: enhance your terminal experience! Read, e.g.: [introduction](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/), [customize key bindings](https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/)
 
 # 5. Advanced Topics
-- ROS, Python2, and Python3: [Working With Python 3 In ROS Kinetic Or Melodic](https://dhanoopbhaskar.com/blog/2020-05-07-working-with-python-3-in-ros-kinetic-or-melodic/)
+- ROS, Python2, and Python3: [Our working overview article](https://github.com/macs-lab/lab_doc/blob/master/docs/all-about-ROS-for-manufacturing.org), [Working With Python 3 In ROS Kinetic Or Melodic](https://dhanoopbhaskar.com/blog/2020-05-07-working-with-python-3-in-ros-kinetic-or-melodic/)
 - The actionlib is used quite often in [ROS_Control](http://wiki.ros.org/ros_control), [MoveIt!](https://moveit.ros.org/) and 
  [ROS_Navigation](http://wiki.ros.org/navigation). It's good to know what is called an action. http://wiki.ros.org/actionlib. 
-- Gazebo Simulation: See https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding
+- Gazebo Simulation: See [our working onboarding article](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
 - [ROS_control](http://wiki.ros.org/ros_control). Our manipulators use the [joint_trajectory_controller](http://wiki.ros.org/joint_trajectory_controller)
 - [MoveIt](https://moveit.ros.org/).
