@@ -38,11 +38,10 @@
   * Design principles
   * Standards
   * Solidworks
-  * Build and fabrication
+  * Build and fabrication: our lab has two Ender 3 3D printers (see e.g., manual [here](https://manuals.plus/creality/creality-ender-3-3d-printer-manual)).
 * Mechatronics
   * Electronics
   * PID
   * Motor control onboarding
   * Cameras and sensing onboarding
-* 3D printing onboarding
 * [Controls](https://faculty.washington.edu/chx/learningtree/)
