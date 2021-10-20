@@ -12,7 +12,7 @@
 * Robotics
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
-  * Theory: [Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
+  * Theory: [Prof. Chen's course on Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
   * UR robot onboarding <!-- Hui -->
   * [MIR mobile robot onboarding](https://www.mobile-industrial-robots.com/media/2714/mir100-user-guide_robot-interface-20-v10.pdf)
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
