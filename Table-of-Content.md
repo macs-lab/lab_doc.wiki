@@ -45,4 +45,4 @@
   * Motor control onboarding
   * Cameras and sensing onboarding
 * 3D printing onboarding
-* Controls
+* [Controls](https://faculty.washington.edu/chx/learningtree/)
