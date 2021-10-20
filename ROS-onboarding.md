@@ -5,7 +5,7 @@ This is the easiest way and it will not destroy your current system in any way. 
 
 There are many detailed tutorials on this topic, for example, https://itsfoss.com/install-linux-in-virtualbox/
 
-We are using **ROS Melodic** so please install Ubuntu **18.04 LTS** version. Research into upgrading to the more recent long-term support **[ROS Noetic Ninjemys](http://wiki.ros.org/noetic/Installation)** is underway 2021-2022.
+We are using **ROS Melodic** so please install Ubuntu **18.04 LTS** version. This is the version that is currently [used by ROS-Industrial](https://industrial-training-master.readthedocs.io/en/melodic/_source/setup/PC-Setup---ROS.html). Research into upgrading to the more recent long-term support **[ROS Noetic Ninjemys](http://wiki.ros.org/noetic/Installation)** is underway 2021-2022.
 
 ### 1.2 Dual boot Linux
 If you have enough disk space, you can install a Ubuntu system alongside your Win system (I haven't tested with Mac OS). When you boot your computer, you can choose which OS to go into. This is the current setting on my personal computer.
