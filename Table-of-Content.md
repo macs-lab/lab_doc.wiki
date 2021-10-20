@@ -5,7 +5,7 @@
   * Hardware tools
     * General hardware: [Thorlabs](www.thorlabs.com), [McMaster-Carr](https://www.mcmaster.com/)
     * General optics
-    * Machining
+    * Machining: cf. UW ME Machine Shop
     * Laser optics
 * Writing and publishing
   * [LaTeX](https://www.overleaf.com/learn) and [LyX](https://www.lyx.org)
