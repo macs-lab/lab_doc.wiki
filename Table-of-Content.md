@@ -16,6 +16,11 @@
   * Theory: [Prof. Chen's course on Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
   * UR robot onboarding <!-- Hui -->
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
+  "Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments. While similar to game engines, Gazebo offers physics simulation at a much higher degree of fidelity, a suite of sensors, and interfaces for both users and programs."
+  * RViz visualization and MoveIt
+  Rviz is the primary visualizer in ROS and an incredibly useful tool for debugging robotics. The MoveIt Rviz plugin allows you to setup virtual environments (scenes), create start and goal states for the robot interactively, test various motion planners, and visualize the output.
+    + [[https://wiki.ros.org/rviz][ROS 1 implementation]]
+    + [[https://github.com/ros2/rviz][working progress in ROS 2]]
   * When needed:
     + [MIR mobile robot onboarding](https://www.mobile-industrial-robots.com/media/2714/mir100-user-guide_robot-interface-20-v10.pdf)
     + [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
