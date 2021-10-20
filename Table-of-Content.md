@@ -17,7 +17,7 @@
   * [MIR robot onboarding](https://www.mobile-industrial-robots.com/media/2714/mir100-user-guide_robot-interface-20-v10.pdf)
   * [Gazebo onboarding](https://github.com/macs-lab/lab_doc/wiki/Gazebo-Onboarding)
   * [Using MATLAB in ROS](https://github.com/macs-lab/lab_doc/wiki/Using-MATLAB-in-ROS)
-  * [Running UR driver in separate machine](https://github.com/macs-lab/lab_doc/wiki/Running-Universal_Robots_ROS_Driver-in-a-separate-machine)
+  * [Running UR driver on a separate machine](https://github.com/macs-lab/lab_doc/wiki/Running-Universal_Robots_ROS_Driver-in-a-separate-machine)
 
 * Programming
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
