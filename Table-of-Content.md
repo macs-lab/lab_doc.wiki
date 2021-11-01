@@ -28,6 +28,7 @@
 
 * Programming
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
+  * [Unix tutorial 2](http://www.ee.surrey.ac.uk/Teaching/Unix/)
   * MATLAB
   * Python
       * Introduction: [A whirlwind tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/)
