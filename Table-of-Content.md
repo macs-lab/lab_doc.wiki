@@ -7,6 +7,8 @@
     * General optics
     * Machining: cf. UW ME Machine Shop
     * Laser optics
+    *[How to learn CS](https://csdiy.wiki/)
+
 * Writing and publishing
   * [LaTeX](https://www.overleaf.com/learn) and [LyX](https://www.lyx.org)
 * Robotics
