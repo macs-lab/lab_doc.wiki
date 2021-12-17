@@ -7,7 +7,7 @@
     * General optics
     * Machining: cf. UW ME Machine Shop
     * Laser optics
-    *[How to learn CS](https://csdiy.wiki/)
+    
 
 * Writing and publishing
   * [LaTeX](https://www.overleaf.com/learn) and [LyX](https://www.lyx.org)
@@ -38,7 +38,9 @@
       * Linear algebra, data analysis, visualization, and more: [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
   * C++
       * [learncpp.com](https://www.learncpp.com/)
-  * Machine learning on [PyTorch](https://pytorch.org) 
+  * Machine learning on [PyTorch](https://pytorch.org)
+  * [How to learn CS](https://csdiy.wiki/)
+ 
 
 * Design
   * Design principles
