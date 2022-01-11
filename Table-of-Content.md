@@ -30,6 +30,7 @@
     + [Running UR driver on a separate machine](https://github.com/macs-lab/lab_doc/wiki/Running-Universal_Robots_ROS_Driver-in-a-separate-machine)
 
 * Programming
+  * [CS Basic tool](https://missing.csail.mit.edu/2020/)
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
   * [Unix tutorial 2](http://www.ee.surrey.ac.uk/Teaching/Unix/)
   * MATLAB
