@@ -40,7 +40,7 @@
   * C++
       * [learncpp.com](https://www.learncpp.com/)
   * Machine learning on [PyTorch](https://pytorch.org)
-  * [How to learn CS](https://csdiy.wiki/) (only content is Chinese)
+  * [How to learn CS](https://teachyourselfcs.com/) 
  
 
 * Design
