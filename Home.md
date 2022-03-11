@@ -12,3 +12,6 @@ Please feel free to add useful information/knowledge here at an appropriate page
 * (list to be extended)
 
 The information related to a specific repository should be in the README of that repository. If you find inaccurate information and want to discuss, open an issue on this repository. Otherwise, go ahead to update the page.
+
+Tips:
+* [Searching in this wiki](https://docs.github.com/en/search-github/searching-on-github/searching-wikis)
