@@ -1,8 +1,3 @@
-Basic Setup of Apriltag_ros
-
-# Resizing an individual tag to a desired dimension.
-To be added
-
 # Making sure [apriltag_ros](http://wiki.ros.org/apriltag_ros) returns tf 
 Before jumping straight to roslaunch the continuous_detection from [apriltag_ros](http://wiki.ros.org/apriltag_ros). Please remember to calibrate your camera. See [here](http://wiki.ros.org/camera_calibration) for documentation on how to calibrate your camera.
 
