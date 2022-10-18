@@ -12,8 +12,9 @@
 * Writing and publishing
   * [LaTeX](https://www.overleaf.com/learn) and [LyX](https://www.lyx.org)
 * Robotics
+
   * [Unix command line basics](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
-  * [Unix tutorial 2](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+  * [CSE 583@uw  Teach bash line, git, Python](http://uwseds.github.io/syllabus.html)
   * Python:Introduction in the Programming section on this page
   * [ROS onboarding](https://github.com/macs-lab/lab_doc/wiki/ROS-onboarding)
   * Theory: [Prof. Chen's course on Robotics, Vision, and Controls](https://faculty.washington.edu/chx/teaching/robotics/)
